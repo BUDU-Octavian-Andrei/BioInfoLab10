@@ -1,3 +1,8 @@
+### Bioinformatics course
+- **Professor**: [Paul A. Gagniuc](https://github.com/Gagniuc)
+- **Faculty**: [Faculty of Engineering in Foreign Languages ​​(FILS)](https://fils.upb.ro/en/home-english-2/)
+- **University**: [UPB](https://upb.ro/)
+- Student: BUDU Octavian-Andrei
 # Log likelihood matrix
 
 Builds a Markov transition matrix from each of two DNA sequences (a "+" model from `s0` and a "−" model from `s1`), then combines them into a log likelihood matrix, `LLM = log2(p / b)`. Positive values mark transitions more typical of `s0`, negative values transitions more typical of `s1`.
